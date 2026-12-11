@@ -101,44 +101,43 @@ Currently exploring **Agentic AI, LLM applications, and intelligent automation.*
 <table>
   <tr>
     <td width="50%">
-      <h3>📧 <a href="https://github.com/bytescom/AutoJobMailer">AutoJobMailer</a></h3>
-      <p>Automated tool to handle job application emails. Built for solving the manual and repetitive job-hunting process.</p>
-      <p><a href="https://www.autojobmailer.online"><b>Live Demo →</b></a></p>
-      <p><code>Next.js</code> <code>AI/ML</code> <code>TailwindCSS</code> <code>Node.js</code></p>
+      <h3>📧 <a href="https://www.autojobmailer.online">AutoJobMailer</a></h3>
+      <p>A job-search workspace for discovering roles, tailoring application materials, autofilling applications, and managing Gmail outreach and follow-ups.</p>
+      <p><code>Next.js</code> <code>MongoDB</code> <code>Clerk</code> <code>Gmail API</code></p>
     </td>
     <td width="50%">
-      <h3>💸 <a href="https://github.com/bytescom/fundmychai">fundmychai</a></h3>
-      <p>A full stack app based on next.js. Inspired by “Buy Me a Coffee”.</p>
-      <p><a href="https://fundmychai.vercel.app"><b>Live Demo →</b></a></p>
-      <p><code>Next.js</code> <code>JavaScript</code> <code>MongoDB</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3>🍬 <a href="https://github.com/bytescom/sweet-shop-management">sweet-shop-management</a></h3>
-      <p>A full-stack sweet shop app with JWT auth, role-based access, inventory management, and 100% tested REST API.</p>
-      <p><a href="https://github.com/bytescom/sweet-shop-management"><b>View Repository →</b></a></p>
-      <p><code>Next.js</code> <code>JavaScript</code> <code>MongoDB</code></p>
-    </td>
-    <td width="50%">
-      <h3>📍 <a href="https://github.com/bytescom/Realtime-tracking-app">Realtime-tracking-app</a></h3>
-      <p>The Real-Time Geolocation Tracking using node.js, express, ejs and socket.io</p>
-      <p><a href="https://github.com/bytescom/Realtime-tracking-app"><b>Live Repository →</b></a></p>
-      <p><code>Node.js</code> <code>Socket.io</code> <code>JavaScript</code></p>
+      <h3>🎬 <a href="https://github.com/bytescom/ai-video-assistant">AI Video Assistant</a></h3>
+      <p>A multimodal meeting assistant that transcribes and summarizes recordings, extracts action items, and answers questions with transcript-grounded RAG.</p>
+      <p><a href="https://github.com/bytescom/ai-video-assistant"><b>View Repository →</b></a></p>
+      <p><code>Python</code> <code>Whisper</code> <code>LangChain</code> <code>ChromaDB</code> <code>Streamlit</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <h3>🌐 <a href="https://github.com/bytescom/keeknow">keeknow</a></h3>
-      <p>A web that uses Express.js + MongoDB backend that handles user authentication and JWT authorization.</p>
-      <p><a href="https://keeknow.up.railway.app"><b>Live Demo →</b></a></p>
-      <p><code>Express.js</code> <code>MongoDB</code> <code>EJS</code></p>
+      <h3>🔬 <a href="https://github.com/bytescom/research-mind">ResearchMind</a></h3>
+      <p>An autonomous multi-agent research system that searches the live web, synthesizes findings into reports, and reviews its results.</p>
+      <p><a href="https://github.com/bytescom/research-mind"><b>View Repository →</b></a></p>
+      <p><code>Python</code> <code>LangChain</code> <code>OpenAI</code> <code>Streamlit</code></p>
     </td>
     <td width="50%">
-      <h3>🎨 <a href="https://github.com/bytescom/thirtysixstudio">thirtysixstudio</a></h3>
-      <p>Clone this agency website with improved responsiveness and a cleaner, more refined frontend.</p>
-      <p><a href="https://thirtysixstudio-beryl.vercel.app/"><b>Live Demo →</b></a></p>
-      <p><code>React</code> <code>Tailwind CSS</code> <code>JavaScript</code></p>
+      <h3>🧠 <a href="https://github.com/bytescom/machine_learning_projects">Machine Learning Projects</a></h3>
+      <p>A collection of machine learning experiments and projects built with Python and Jupyter notebooks.</p>
+      <p><a href="https://github.com/bytescom/machine_learning_projects"><b>View Repository →</b></a></p>
+      <p><code>Python</code> <code>Jupyter Notebook</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3>📈 <a href="https://github.com/bytescom/customer-trend-data-analysis">Customer Trend Analysis</a></h3>
+      <p>Customer trend analysis using SQL, Python, and Power BI.</p>
+      <p><a href="https://github.com/bytescom/customer-trend-data-analysis"><b>View Repository →</b></a></p>
+      <p><code>SQL</code> <code>Python</code> <code>Power BI</code></p>
+    </td>
+    <td width="50%">
+      <h3>🍔 <a href="https://github.com/bytescom/ziggato-mern-app">Ziggato MERN App</a></h3>
+      <p>A production-ready, full-stack food delivery application built with the MERN stack.</p>
+      <p><a href="https://ziggato.vercel.app/"><b>Live Demo →</b></a></p>
+      <p><code>MongoDB</code> <code>Express.js</code> <code>React</code> <code>Node.js</code></p>
     </td>
   </tr>
 </table>
