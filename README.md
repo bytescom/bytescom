@@ -1,59 +1,97 @@
+
 # Hey, I'm Pankaj Kumar 👋
 
-<img src="https://readme-typing-svg.herokuapp.com/?font=JetBrains+Mono&weight=600&size=20&color=7C6BFF&center=false&vCenter=true&width=650&height=45&lines=Full-Stack+Developer;Python+Developer+%26+AI%2FML+Learner;Built+strong+foundations+in+Python+and+AI%2FML." />
+### Full-Stack Developer | AI Engineer | Indie Hacker
+
+I build web applications, SaaS products, and AI-powered tools.
+
+I'm passionate about turning ideas into practical software — from designing scalable backends and building modern interfaces to integrating AI into real-world applications.
+
+Currently exploring **Agentic AI, LLM applications, and intelligent automation.**
 
 <p>
-  <a href="mailto:hello@pankajk.site"><img src="https://img.shields.io/badge/Email-7C6BFF?style=for-the-badge&logo=gmail&logoColor=white" /></a>&nbsp;
-  <a href="https://linkedin.com/in/justpankajk"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>&nbsp;
-  <!-- <a href="https://twitter.com/Pankaj"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" /></a>&nbsp;
-  <a href="https://pankajk.site"><img src="https://img.shields.io/badge/Website-0a0a0f?style=for-the-badge&logo=googlechrome&logoColor=7C6BFF" /></a> -->
+  <a href="mailto:hello@pankajk.site"><img src="https://img.shields.io/badge/Email-7C6BFF?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://linkedin.com/in/justpankajk"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://pankajk.site"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 </p>
 
-
 ---
 
-## About Me
+## 🚀 What I'm Up To
 
-Full-Stack Developer with a strong grip on **JavaScript** and **Python** — and a growing obsession with **AI/ML**. I like building systems that are clean under the hood and actually useful in the real world.
+- 🛠️ Building SaaS products and full-stack applications.
+- 🤖 Exploring AI agents, LLMs, RAG, and intelligent automation.
+- 🐍 Working with Python for backend development and AI engineering.
+- ⚡ Building modern web applications with JavaScript, React, and Next.js.
+- 🌱 Continuously learning, experimenting, and shipping new ideas.
 
-I've shipped 20+ projects across web apps, automation tools, and dashboards — some in production, some just to scratch my own itch. Right now I'm focused on combining solid full-stack fundamentals with intelligent, data-driven features.
+## 💻 Tech Stack
 
-- 🔭 Building **SaaS tools and automation systems** — from idea to deployed product
-- 🧠 Integrating **AI/ML** into real apps — model inference, smart features, data pipelines
-- 🐍 Using **Python** daily for backend logic, scripting, and ML work
-- ⚡ **JavaScript** is my bread and butter — React, Next.js, Node.js across the stack
-- 🎮 Into tech and productivity systems when I step away from the terminal
-
----
-
+**Languages**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React.js](https://img.shields.io/badge/React.js-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+
+**Frontend Development**
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white)
+
+**Backend Development**
+
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![RESTful APIs](https://img.shields.io/badge/RESTful_APIs-000000?style=for-the-badge&logo=json-web-tokens&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge&logo=postman&logoColor=white)
+
+**AI & Machine Learning**
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+
+**Databases & Cloud**
 
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-7C6BFF?style=for-the-badge&logo=scikit-learn&logoColor=white)
-<!-- ![Deep Learning](https://img.shields.io/badge/Deep_Learning-0a0a0f?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Pattern Recognition](https://img.shields.io/badge/Pattern_Recognition-00d4aa?style=for-the-badge&logo=opencv&logoColor=white)
-![Statistics](https://img.shields.io/badge/Statistics-FFD700?style=for-the-badge&logo=scipy&logoColor=black) -->
+**Tools & Workflow**
 
-
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
 ---
 
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+<p align="center">
+  <i>Building things, breaking things, and learning along the way.</i>
+</p>
+
+/*
 ## 📊 GitHub Stats
 
 <p align="center">
@@ -64,6 +102,8 @@ I've shipped 20+ projects across web apps, automation tools, and dashboards — 
   <img src="https://komarev.com/ghpvc/?username=bytescom&label=Profile%20Views&color=7C6BFF&style=flat" />
   <img src="https://img.shields.io/github/followers/bytescom?label=Followers&style=flat&color=00d4aa" />
 </p>
+
+*/
 
 ## 🚀 Featured Projects
 
