@@ -7,7 +7,7 @@ I build web applications, SaaS products, and AI-powered tools.
 
 I'm passionate about turning ideas into practical software — from designing scalable backends and building modern interfaces to integrating AI into real-world applications.
 
-Currently exploring **Agentic AI, LLM applications, and intelligent automation.**
+Currently exploring **Agentic AI, LLM applications and intelligent automation.**
 
 <p>
   <a href="mailto:hello@pankajk.site"><img src="https://img.shields.io/badge/Email-7C6BFF?style=for-the-badge&logo=gmail&logoColor=white" /></a>
@@ -150,7 +150,7 @@ Currently exploring **Agentic AI, LLM applications, and intelligent automation.*
 Projects shipped      20+
 Hackathons entered    ✓
 Building in public    ✓
-Currently learning    Python + AI/ML Integrations
+Currently learning    AI Agents + Agentic Workflows 
 ```
 
 ---
